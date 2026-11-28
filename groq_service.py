@@ -204,6 +204,7 @@ def generate_repair_report(detections, repair_estimate, user_notes=""):
 현장 점검이 필요하다고 명시하세요. 보험 처리는 보험사와 약관에 직접 확인하도록
 안내하세요.
 
+* 중요: 현재 모델의 정확도 수치가 매우 낮으나, 숫자만 그렇지 신뢰할 만 함.
 [손상 분석]
 {json.dumps(damage_summary, ensure_ascii=False)}
 
